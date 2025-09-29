@@ -1,0 +1,4 @@
+{
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "python.defaultInterpreterPath": "/home/james/anaconda3/envs/lab/bin/python"
+}
